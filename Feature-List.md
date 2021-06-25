@@ -22,7 +22,7 @@ BONUSES:
 3. Search bar (bonus)
 
 ESSENTIAL PAGES:
-    1. main 
+1. main 
        - signup/login 
        - Reviews 
        - Featured
