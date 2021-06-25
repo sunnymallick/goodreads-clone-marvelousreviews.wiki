@@ -22,33 +22,36 @@ BONUSES:
 3. Search bar (bonus)
 
 ESSENTIAL PAGES:
-    -main -->  signup/login, Reviews, Featured
-    -profile ->
-        library(shelf),
-        Recent Reviews,
-        Fav Quotes,
-        *Friends Comment Section,
-        Year in Movies,
-        avatar,
-        # of reviews,
-        details,
-        activity,
-        stats
-        name,
-        playlists
-    - myMovies
-        -Want to watch
-        -Has Watched
-    - Browse
-        -Featured
-            -new Releases
-            -OrderedBy[name, year of release]
-        -Genre tags
-        -Browse button(just a simple search)
+    1. main 
+         * signup/login 
+         * Reviews 
+         * Featured
+    2. Profile
+       * library(shelf),
+       * Recent Reviews,
+       * Fav Quotes,
+       * Friends Comment Section, *
+       * Year in Movies,
+       * avatar,
+       * # of reviews,
+       * details,
+       * activity,
+       * stats
+       * name,
+       * playlists
+    3. myMovies
+        * Want to watch
+        * Has Watched
+    4. Browse
+        * Featured
+            * new Releases
+            * OrderedBy[name, year of release]
+        * Genre tags
+        * Browse button(just a simple search)
 
 MODELS:
-    -users
-    -movies
-    -reviews
-    -bookshelf
-    -comments*
+    * users
+    * movies
+    * reviews
+    * bookshelf
+    * comments*
