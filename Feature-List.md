@@ -23,13 +23,13 @@ BONUSES:
 
 ESSENTIAL PAGES:
     1. main 
-         * signup/login 
-         * Reviews 
-         * Featured
+       - signup/login 
+       - Reviews 
+       - Featured
     2. Profile
-       * library(shelf),
-       * Recent Reviews,
-       * Fav Quotes,
+       - library(shelf),
+       - Recent Reviews,
+       - Fav Quotes,
        * Friends Comment Section, *
        * Year in Movies,
        * avatar,
