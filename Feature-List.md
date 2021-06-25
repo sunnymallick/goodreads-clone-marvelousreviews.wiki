@@ -1,7 +1,7 @@
 FEATURES FOR MVP:
 
 1. Create new account
-    -users can sign up/log in and out
+    - users can sign up/log in and out
     - functionality is limited when not logged in (no likes/dislikes, leaving reviews or following abilities but you can search)
     - redirect users to profile when they log in (their own library)
     - logged out users get directed back to the homepage
@@ -27,18 +27,18 @@ ESSENTIAL PAGES:
        - Reviews 
        - Featured
     2. Profile
-*        library(shelf)
-*        Recent Reviews
-*        Fav Quotes
-*        Friends Comment Section *
-*        Year in Movies,
-*        avatar,
-*        # of reviews,
-*        details,
-*        activity,
-*        stats
-*        name,
-*        playlists
+       library(shelf)
+       Recent Reviews
+       Fav Quotes
+       Friends Comment Section *
+       Year in Movies,
+       avatar,
+       # of reviews,
+       details,
+       activity,
+       stats
+       name,
+       playlists
     3. myMovies
         * Want to watch
         * Has Watched
