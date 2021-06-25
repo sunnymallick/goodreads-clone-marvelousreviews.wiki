@@ -7,7 +7,7 @@ This example will be based off of Goodreads. Goodviews, a Goodreads clone, is a 
 
 [User Stories](https://github.com/sunnymallick/goodreads-clone-goodmovies/wiki/User-Stories#user-stories)
 
-Database Schema
+[Database Schema](https://github.com/sunnymallick/goodreads-clone-goodmovies/wiki/Database-Schema)
 
 [API Documentation](https://github.com/sunnymallick/goodreads-clone-goodmovies/wiki/API-Documentation#api-routes)
 
