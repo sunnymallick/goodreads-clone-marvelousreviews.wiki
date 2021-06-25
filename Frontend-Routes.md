@@ -1,6 +1,4 @@
-# **Frontend Routes**
 
-***
 # _User-facing routes_
 
 ***
