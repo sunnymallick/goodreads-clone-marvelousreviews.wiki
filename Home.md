@@ -9,6 +9,6 @@ User Stories
 
 Database Schema
 
-API Documentation
+[API Documentation](https://github.com/sunnymallick/goodreads-clone-goodmovies/wiki/API-Documentation#api-routes)
 
 Frontend Routes
