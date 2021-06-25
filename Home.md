@@ -11,4 +11,4 @@ This example will be based off of Goodreads. Goodviews, a Goodreads clone, is a 
 
 [API Documentation](https://github.com/sunnymallick/goodreads-clone-goodmovies/wiki/API-Documentation#api-routes)
 
-Frontend Routes
+[Frontend Routes](https://github.com/sunnymallick/goodreads-clone-goodmovies/wiki/Frontend-Routes)
