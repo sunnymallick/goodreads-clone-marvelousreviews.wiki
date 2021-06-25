@@ -32,25 +32,23 @@
 
 # `/movies`
 ### **Movies page: this page displays the movies database**
-* `GET /`
+* `GET /movies`
 
 ***
 
 
 # `/myProfile/:id`
 ### **Profile page specific to user: this page displays the logged in user's profile**
-* `GET /`
-* `POST /`
-* `DELETE /`
-* `PUT /`
+* `GET /user/:id`
+* `DELETE /user/:id`
+* `PUT /user/:id`
 
 ***
 
 
 # `/movies/:id`
 ### **Specific movie information for the user**
-* `GET /`
-* `POST /`
-* `DELETE /`
-* `PUT /`
+* `GET /movies/:id`
+* `POST /movies/:id` 
+
 
