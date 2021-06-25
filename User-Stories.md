@@ -1,5 +1,5 @@
 USER STORIES:
-* = need to be logged in, will pop up with login/signup. If user clicks signup, page redirects
+'*' = need to be logged in, will pop up with login/signup. If user clicks signup, page redirects
     main:
         Sign Up
             As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
