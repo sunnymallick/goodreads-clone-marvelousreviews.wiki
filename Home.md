@@ -1,4 +1,4 @@
-# Welcome to the goodreads-clone-goodmovies wiki!
+# **🎬🎥📺 Welcome to the goodreads-clone-goodmovies wiki! 🎬🎥📺**
 
 This example will be based off of Goodreads. Goodviews, a Goodreads clone, is a social website designed to allow users to publicly share their movie libraries, along with reviews and ratings in a simple platform.
 
