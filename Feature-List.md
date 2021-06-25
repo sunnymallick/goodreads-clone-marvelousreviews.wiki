@@ -27,18 +27,18 @@ ESSENTIAL PAGES:
        - Reviews 
        - Featured
     2. Profile
-       - library(shelf),
-       - Recent Reviews,
-       - Fav Quotes,
-       * Friends Comment Section, *
-       * Year in Movies,
-       * avatar,
-       * # of reviews,
-       * details,
-       * activity,
-       * stats
-       * name,
-       * playlists
+      *  - library(shelf),
+*        - Recent Reviews,
+*        - Fav Quotes,
+*        * Friends Comment Section, *
+*        * Year in Movies,
+*        * avatar,
+*        * # of reviews,
+*        * details,
+*        * activity,
+*        * stats
+*        * name,
+*        * playlists
     3. myMovies
         * Want to watch
         * Has Watched
