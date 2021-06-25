@@ -27,10 +27,10 @@ ESSENTIAL PAGES:
        - Reviews 
        - Featured
     2. Profile
-*        library(shelf),
-*        Recent Reviews,
-*        Fav Quotes,
-*        Friends Comment Section, *
+*        library(shelf)
+*        Recent Reviews
+*        Fav Quotes
+*        Friends Comment Section *
 *        Year in Movies,
 *        avatar,
 *        # of reviews,
