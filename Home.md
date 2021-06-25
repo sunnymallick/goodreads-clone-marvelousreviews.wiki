@@ -5,7 +5,7 @@ This example will be based off of Goodreads. Goodviews, a Goodreads clone, is a 
 
 Feature List
 
-User Stories
+[User Stories](https://github.com/sunnymallick/goodreads-clone-goodmovies/wiki/User-Stories#user-stories)
 
 Database Schema
 
